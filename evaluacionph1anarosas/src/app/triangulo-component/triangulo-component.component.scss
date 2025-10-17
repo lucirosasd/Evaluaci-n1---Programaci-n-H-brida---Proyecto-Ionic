@@ -1,0 +1,57 @@
+/* #inputs {
+    background-color: rgb(255, 249, 249);
+    border-radius: 5px;
+    padding: 2px;
+    width: 90%;
+    align-content: center;
+    border-bottom: solid 1px;
+} */
+
+div {
+    padding: 3% 10%;
+}
+
+#inputs {
+    margin-bottom: 10px;
+    border-bottom: solid 1px;
+    border-radius: 4px;
+    border-color: gray;
+    background-color: #e6f9ff;
+}
+
+
+ion-button {
+    --background: blue;
+    --background-hover: #00a6ff;
+    --background-activated: blue;
+    --background-focused: blue;
+
+    --color: white;
+
+    --border-radius: 0px 30px 30px 30px;
+
+    --ripple-color: deeppink;
+
+    --padding-top: 10px;
+    --padding-bottom: 10px;
+
+}
+
+#informacion {
+    margin: 10% 10% 4% 10%;
+    padding: 5% 5%;
+    box-shadow: 2px 2px 15px 1px rgb(228, 228, 228);
+    border-radius: 20px;
+}
+
+
+#texto_teoria {
+    padding: 0% 5%;
+}
+
+img {
+    width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}

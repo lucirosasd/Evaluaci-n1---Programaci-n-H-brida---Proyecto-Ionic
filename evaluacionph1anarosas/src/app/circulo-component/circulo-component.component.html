@@ -1,0 +1,35 @@
+<div id="informacion">
+    <h1>Círculo</h1>
+    <p>Perímetro</p>
+
+    <div id="texto_teoria">
+        <p>El perímetro de un circulo es la longitud de línea
+            que tomará su borde.</p>
+    </div>
+    <div id="grid">
+
+        <div id="teoria">
+            <p id="rojo">Donde:</p>
+            <p id="rojo"><em>P: </em>perímetro</p>
+            <p id="rojo"><em>d: </em>diámetro</p>
+            <p id="rojo"><em>r: </em>radio del círculo</p>
+            <p id="rojo"><em>π: </em>3.1416</p>
+        </div>
+        <div id="imagen">
+            <img src="../assets/circulo2.jpg" alt="circulo">
+        </div>
+    </div>
+</div>
+
+<div id="entradas">
+    <ion-input label="Radio en cm" label-placement="floating" fill="solid" id="inputs" lines="none"
+        [(ngModel)]="radio"></ion-input>
+</div>
+
+<div id="botones">
+    <ion-button id="boton" (click)="calcularPerimetro()">Calcular perímetro</ion-button>
+</div>
+
+<div id="resultado" *ngIf="resultado">
+    <p>El perímetro es: {{ resultado }} cm</p>
+</div>

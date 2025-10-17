@@ -1,0 +1,30 @@
+<div id="informacion">
+  <h1>Triángulo</h1>
+  <p>Perímetro</p>
+
+  <div id="texto_teoria">
+    <p>El perímetro de un circulo es la suma de la
+      longitud de sus tres lados. En otras palabras,
+      es la medida total del contorno o borde del triángulo.</p>
+  </div>
+  <div id="imagen">
+    <img src="../assets/triangulo.jpg" alt="circulo">
+  </div>
+</div>
+
+
+<div>
+  <ion-input label="Lado A (cm)" label-placement="floating" fill="solid" id="inputs" [(ngModel)]="ladoA"
+    type="number"></ion-input>
+  <ion-input label="Lado B (cm)" label-placement="floating" fill="solid" id="inputs" [(ngModel)]="ladoB"
+    type="number"></ion-input>
+  <ion-input label="Lado C (cm)" label-placement="floating" fill="solid" id="inputs" [(ngModel)]="ladoC"
+    type="number"></ion-input>
+</div>
+<div id="botones">
+  <ion-button id="boton" (click)="calcularPerimetro()">Calcular perímetro</ion-button>
+</div>
+
+<div *ngIf="resultado">
+  <p>El perímetro es: {{ resultado }} cm</p>
+</div>
